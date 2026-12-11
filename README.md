@@ -95,7 +95,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [OANDA Agentic Access](https://apis.io/agentic-access/oanda/oanda-agentic-access/)
 
-#### JSON Schema (156)
+#### JSON Schema (168)
 
 The data models the API reads and writes.
 
@@ -124,13 +124,14 @@ The data models the API reads and writes.
 - [ClientRequestID](https://apis.io/schemas/oanda/ClientRequestID/)
 - [ClientTag](https://apis.io/schemas/oanda/ClientTag/)
 - [CloseTransaction](https://apis.io/schemas/oanda/CloseTransaction/)
-- …and 131 more published on APIs.io
+- …and 143 more published on APIs.io
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Oanda Context](https://apis.io/jsonld/oanda/oanda/)
+- [Oanda Context](https://apis.io/jsonld/oanda/oanda-context/)
 
 #### Examples (39)
 
